@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "C: Build & Run",
+            "type": "shell",
+            "command": "bash",
+            "args": [
+                "-c",
+                "clear; gcc \"${file}\" -o \"${fileDirname}/${fileBasenameNoExtension}\" && \"${fileDirname}/${fileBasenameNoExtension}\"; echo; read -n 1 -s -r -p 'Press any key to close...'"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "focus": true,
+                "panel": "dedicated",
+                "showReuseMessage": false,
+                "close": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
